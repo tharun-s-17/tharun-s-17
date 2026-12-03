@@ -1,47 +1,52 @@
-# Hi, I'm Tharun S 👋
+<div align="center">
 
-**Data Analyst and Finance / Accounting Associate** based in Bengaluru, India.
-B.Com graduate (2026), Government First Grade College, Yelahanka.
+<img src="assets/banner.svg" alt="Tharun S: Data Analyst | Finance & Accounting Associate" width="100%">
 
-I turn messy business data into clear numbers—revenue, shrinkage, margins, and KPIs—using SQL, Excel, and AI tools, backed by a working knowledge of accounting, GST, and TallyPrime.
+<br>
 
-📍 Bengaluru, Karnataka · 🗣️ English, Hindi, Kannada, Telugu
+[![Portfolio](https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge)](https://tharuns.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E5B43?style=for-the-badge)](https://www.linkedin.com/in/tharun-s-17-x)
+[![Email](https://img.shields.io/badge/Email-1A1A1A?style=for-the-badge)](mailto:tharun.s.work@gmail.com)
+
+Bengaluru, India · Open to entry-level roles
+
+</div>
+
+## About me
+
+I'm a B.Com graduate (2026, CGPA 7.51) who turns business data into clear numbers: revenue, shrinkage, margins and KPIs. I work with SQL, Excel and AI tools, backed by a grounding in accounting, GST and TallyPrime.
+
+## What I work on
+
+- **Data & reporting:** SQL (MySQL), Advanced Excel, Power BI, data cleaning, KPI tracking, MIS reporting
+- **Finance & accounting:** TallyPrime, GST, income tax, financial accounting and analysis
+- **AI & productivity:** ChatGPT, Gemini and Claude for analysis, formulas, SQL and workflow automation
+
+## Selected work
+
+- **[Quick-Commerce Financial & Operations Analysis](https://github.com/tharun-s-17/QuickCommerce-Financial-Operations-Analysis)**<br>
+  A 9-table MySQL database (121,000+ records) and Excel dashboard covering sales, inventory shrinkage, CAC and ROAS.<br>
+  `MySQL` `Excel` `KPI tracking`
+
+- **[Excel Sales Dashboard](https://github.com/tharun-s-17/Corporate-Sales-Excel-Dashboard)**<br>
+  Cleaned global sales data and an interactive dashboard to track segment performance.<br>
+  `Pivot Tables` `Slicers` `Data cleaning`
+
+- **[SME Accounting & GST Compliance](https://github.com/tharun-s-17/SME-Accounting-GST-Compliance-TallyPrime)**<br>
+  Personal project with sample data: wholesale accounting, GSTR-1 and GSTR-3B checks, bank reconciliation and financial reporting.<br>
+  `TallyPrime` `Excel` `GST`
+
+## Education & certifications
+
+- **B.Com**, Government First Grade College, Yelahanka (BCU) · 2023–2026
+- **Job simulations on Forage:** Audit (KPMG UK) · GenAI Powered Data Analytics (Tata) · Data Analytics (Deloitte Australia)
+
+## Languages
+
+English · Kannada (native) · Hindi · Telugu
 
 ---
 
-## 🛠️ Skills
-
-| Area | Tools and knowledge |
-|---|---|
-| **Data analysis** | Advanced Excel (pivot tables, dashboards, formulas), SQL (MySQL) |
-| **Finance and accounting** | TallyPrime, GST, income tax, financial analysis |
-| **Reporting** | KPI tracking, MIS reporting, dashboards |
-| **AI & productivity** | ChatGPT, Gemini, Claude (data analysis, formula & SQL generation, workflow automation) |
-
----
-
-## 📊 Projects
-
-### [SME Accounting & GST Compliance (TallyPrime)](https://github.com/tharun-s-17/SME-Accounting-GST-Compliance-TallyPrime)
-End-to-end wholesale accounting, **GSTR-3B reconciliation, and financial reporting** simulated for a Bengaluru-based SME.
-**Tools:** TallyPrime, Excel
-
-### [QuickCommerce Financial Operations Analysis](https://github.com/tharun-s-17/QuickCommerce-Financial-Operations-Analysis)
-SQL and Excel analysis of quick-commerce **revenue, inventory shrinkage, and marketing efficiency**.
-**Tools:** SQL (MySQL), Excel
-
-### [Corporate Sales Excel Dashboard](https://github.com/tharun-s-17/Corporate-Sales-Excel-Dashboard)
-Interactive Excel dashboard covering **global sales, product profitability, and customer segments**.
-**Tools:** Excel
-
----
-
-## 📫 Let's connect
-
-- 💼 LinkedIn: [in/tharun-s-17-x](https://www.linkedin.com/in/tharun-s-17-x)
-- ✉️ Email: tharun.s.work@gmail.com
-- 🌐 Portfolio: [tharuns.pages.dev](https://tharuns.pages.dev)
-
----
-
-*Currently adding more finance and SQL projects.*
+<div align="center">
+<sub>Currently adding more finance and SQL projects.</sub>
+</div>
