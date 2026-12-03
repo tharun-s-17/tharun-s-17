@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Tharun S: Data Analyst | Finance & Accounting Associate" width="100%">
+<img src="assets/banner.svg" alt="Tharun S" width="100%">
+
+<img src="assets/typing.svg" alt="Turning numbers into next steps. Data Analyst. Finance and Accounting Associate." width="100%">
 
 <br>
 
@@ -12,7 +14,7 @@ Bengaluru, India · Open to entry-level roles
 
 </div>
 
-## About me
+## Hey, I'm Tharun 👋
 
 I'm a B.Com graduate (2026, CGPA 7.51) who turns business data into clear numbers: revenue, shrinkage, margins and KPIs. I work with SQL, Excel and AI tools, backed by a grounding in accounting, GST and TallyPrime.
 
@@ -21,6 +23,17 @@ I'm a B.Com graduate (2026, CGPA 7.51) who turns business data into clear number
 - **Data & reporting:** SQL (MySQL), Advanced Excel, Power BI, data cleaning, KPI tracking, MIS reporting
 - **Finance & accounting:** TallyPrime, GST, income tax, financial accounting and analysis
 - **AI & productivity:** ChatGPT, Gemini and Claude for analysis, formulas, SQL and workflow automation
+
+## Tools I use
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-8A6D00?style=for-the-badge)
+![TallyPrime](https://img.shields.io/badge/TallyPrime-1E5B43?style=for-the-badge)
+![GST](https://img.shields.io/badge/GST-3D4A45?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-0F7A62?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-5B5FC7?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-A8553A?style=for-the-badge&logo=claude&logoColor=white)
 
 ## Selected work
 
